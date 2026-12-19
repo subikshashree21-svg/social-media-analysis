@@ -44,4 +44,5 @@ This project explores Instagram post performance using Python and data analytics
 ## Conclusion
 This project demonstrates how Python and data analytics can be used to explore social media performance, identify engagement patterns and generate insights that may support content strategy decisions.
 
-*Note: Findings are specific to the dataset analysed and do not establish cause-and-effect relationships.*
+## Internship Information
+Intern ID: CIS1048
